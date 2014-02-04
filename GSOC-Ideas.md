@@ -1,4 +1,3 @@
-# System
 
 ## Core improvements
 * Spatial Subdivision (bsptree, octree, hybrid, etc.) Camera Collision and Occlusion Culling (architectural scenes)
