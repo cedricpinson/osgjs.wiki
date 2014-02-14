@@ -1,8 +1,8 @@
-
 ## Core improvements
-* Spatial Subdivision (bsptree, octree, hybrid, etc.) Camera Collision and Occlusion Culling (architectural scenes)
+* Spatial Subdivision (aabbtree, bsptree, octree, hybrid, etc.) Camera Collision and Occlusion Culling (architectural scenes)
 * Paging Loading/Scene nodes with specialized node (terrain pages node)
 * Webgl 2.0 renderer core engines modification and support (from extensions to tiled-deferred renderer)
+* Geometry helpers (accessing triangles attributes by index, accessing texture and material property bu triangle/uv, allowing geometry editing, freezing to vertex color, raytracing, geometry algorithms like remeshing, simplification etc)
 
 ## Samples
 * on the fly js conversion (obj, stl, ply, file format) in ogjs, and display.
