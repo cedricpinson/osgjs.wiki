@@ -4,7 +4,7 @@ OSGJS is a WebGL framework based on OpenSceneGraph concepts. It allows an indivi
 
 The mailing list is available here: http://groups.google.com/group/osgjs
 
-If you are interested in contributing, contact us on the IRC channels #webgl on Freenode, or by e-mail at contact@osgjs.org. Follow @trigrou on twitter to get news and update
+If you are interested in contributing, contact us on the IRC channels #osgjs on Freenode, or by e-mail at contact@osgjs.org. Follow @trigrou on twitter to get news and update
 
 OpenSceneGraph osgjs plugin
 
