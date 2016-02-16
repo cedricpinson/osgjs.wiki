@@ -4,7 +4,7 @@
 
 ### New developments
 * Support for different formats( geoJson, kml, user-defined ). The idea is to implement some kind of plugin system OSG-like
-* ...
+* Support for different webGL versions ( as webGL2 is almost here!)
 
 ### Code refactors
 * Manipulator/event handling refactor
