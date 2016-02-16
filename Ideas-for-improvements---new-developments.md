@@ -1,11 +1,11 @@
-## Performance improvements
+### Performance improvements
 * Improve grpah traversals
 * ....
 
-## Code refactors
+### Code refactors
 * Manipulator/event handling refactor
 *...
 
-## New developments
+### New developments
 * Support for different formats ( geoJson)
 * ...
