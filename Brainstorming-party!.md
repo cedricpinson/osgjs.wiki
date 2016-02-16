@@ -11,4 +11,6 @@
 *...
 
 ### Miscellaneous
+* Documentation needs a bit of love. 
 * Remove branch develop, and develop in master branch
+* Coding Style: are we going to use eslint finally?
