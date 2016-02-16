@@ -7,10 +7,10 @@
 * Support for different webGL versions ( as webGL2 is already here! )
 
 ### Code refactors
-* Manipulator/event handling refactor
-*...
+* Manipulator/event handling refactor: support for event handling decoupled from manipulators. Clean up and do it more OSG-like.
+* ...
 
 ### Miscellaneous
-* Documentation needs a bit of love. 
+* Documentation really needs a bit of love. 
 * Remove branch develop, and develop in master branch
 * Coding Style: are we going to use eslint finally?
