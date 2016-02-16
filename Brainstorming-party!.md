@@ -1,5 +1,5 @@
 ### Performance improvements
-* Improve grpah traversals
+* Improve graph traversals
 * ....
 
 ### Code refactors
