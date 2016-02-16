@@ -3,7 +3,7 @@
 * ....
 
 ### New developments
-* Support for different formats ( geoJson)
+* Support for different formats( geoJson, kml, user-defined ). The idea is to implement some kind of plugin system OSG-like
 * ...
 
 ### Code refactors
