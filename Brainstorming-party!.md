@@ -14,6 +14,7 @@ The idea behind this document is to add proposals to improve osgjs till the end 
 * ...
 
 ### Miscellaneous
-* Documentation really needs a bit of love. 
+* Documentation really needs a bit of love.
+* Redo example landing page as it is unusable now( it has too much glcontexts active, it hangs ). 
 * Remove branch develop, and develop in master branch
 * Coding Style: are we going to use eslint finally?
