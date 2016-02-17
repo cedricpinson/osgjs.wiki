@@ -11,7 +11,7 @@ The idea behind this document is to add proposals to improve osgjs till the end 
 
 ### Code refactors
 * Manipulator/event handling refactor: support for event handling decoupled from manipulators. Clean up and do it more OSG-like.
-* ...
+* Light refactor should be good idea, but it's not clear how far we should differ from osg. OSG has one class for ponctual based Light. Clearly it's not flexible to add custom lights.
 
 ### Miscellaneous
 * Documentation really needs a bit of love.
