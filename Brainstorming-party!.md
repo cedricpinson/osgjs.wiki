@@ -3,7 +3,7 @@
 * ....
 
 ### New developments
-* Support for different formats( geoJson, kml, user-defined ). The idea is to implement some kind of plugin system OSG-like
+* Support for different formats( geoJson, kml, glTF3D, user-defined... ). The idea is to implement some kind of plugin system OSG-like
 * Support for different webGL versions ( as webGL2 is already here! )
 
 ### Code refactors
