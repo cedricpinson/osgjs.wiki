@@ -3,6 +3,7 @@ The idea behind this document is to add proposals to improve osgjs till the end 
 ### Performance improvements
 * Improve graph traversals ( cache partially result of traversals )
 * Limit GC, recycle memory
+more details https://github.com/cedricpinson/osgjs/wiki/Performance-Todo-list
 
 ### New developments
 * Support for different formats( geoJson, kml, glTF3D, user-defined... ). The idea is to implement some kind of plugin system OSG-like
