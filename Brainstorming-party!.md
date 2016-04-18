@@ -13,6 +13,7 @@ more details https://github.com/cedricpinson/osgjs/wiki/Performance-Todo-list
 ### Code refactors
 * Manipulator/event handling refactor: support for event handling decoupled from manipulators. Clean up and do it more OSG-like.
 * Light refactor should be good idea, but it's not clear how far we should differ from osg. OSG has one class for ponctual based Light. Clearly it's not flexible to add custom lights.
+* The ON|OFF with StateSet.setAttributeAndModes( attribute, ON|OVERRIDE ) is not honored correctly. (Here)[https://github.com/cedricpinson/osgjs/issues/258] a proposition of how to implement it
 
 ### Miscellaneous
 * Documentation really needs a bit of love.
