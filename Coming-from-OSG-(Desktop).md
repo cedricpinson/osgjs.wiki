@@ -34,5 +34,10 @@ Even though OSG.js is pretty similar to OSG, there are some differences you shou
 
 ## Debugging OSG.js
 
+There are a lot of tools you can use to debug your javascript/webGL code. Here you have some of them that you will find essential:
+
+* Chrome developer tools
+* Shader Editor chrome extension
+* WebGL insight chrome extension
 
 Add more stuff
