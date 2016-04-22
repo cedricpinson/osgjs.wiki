@@ -17,6 +17,7 @@ more details https://github.com/cedricpinson/osgjs/wiki/Performance-Todo-list
 
 ### Miscellaneous
 * Documentation really needs a bit of love.
+* Add static type definition like flowtype or typescript? 
 * Redo example landing page as it is unusable now( it has too many glcontexts active ). 
 * Remove branch develop, and develop in master branch
 * Coding Style: are we going to use eslint finally?
