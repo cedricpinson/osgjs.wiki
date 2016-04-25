@@ -8,7 +8,7 @@ more details https://github.com/cedricpinson/osgjs/wiki/Performance-Todo-list
 ### New developments
 * Support for different formats( geoJson, kml, glTF3D, user-defined... ). The idea is to implement some kind of plugin system OSG-like
 * Support for different webGL versions ( as webGL2 is already here! )
-* Support for Multiple Render Targets ( webGL2 )and/or WEBGL_draw_buffers ( webGL1)
+* Support for Multiple Render Targets ( webGL2 ) and/or WEBGL_draw_buffers ( webGL1)
 * Implement OverlayNode
 
 ### Code refactors
