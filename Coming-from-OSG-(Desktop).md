@@ -16,6 +16,14 @@ At the moment OSG.js documentation needs a bit of love, but we are on it ( if yo
 
 ## Building and running OSG.js locally
 
+The first thing you need is to install [Node.js](http://nodejs.org). 
+If you already know about grunt, webpack etc, you might want to start right now! Then follow the instructions in the [Readme.md](https://github.com/cedricpinson/osgjs/blob/develop/README.md) file. Be aware, you will need to use a command-line tool and also a git client.
+
+If you prefer to know what's going on under the hoods:
+* npm
+* Grunt
+* Webpack
+
 ## The .osgjs format
 
 Explain binaries, server, headers, etc. and link to convert models from OSG.
