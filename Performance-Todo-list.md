@@ -18,17 +18,17 @@
 - [ ] Always enable frustum culling
 - [ ] Do not reset states to zero between frames when single viewer [#399](https://github.com/cedricpinson/osgjs/issues/399)
 - [ ] Fix Vertex Attribute and Material absence of link so that Shader Compiler know really what VA are needed
-- [ ] Use/allow Vertex Array Object extension
+- [X] Use/allow Vertex Array Object extension
 - [ ] Use/allow UINT index buffer
 - [ ] Compress Vertex Atribute (vertex color = 8bits, normal => 16bits, etc.)
 
 ### Computation Optimizations
 - [ ] If Rigid Body Transforms only, enable "Uniform scaling" mode: only Compute and Bind NormalMatrix shader parameter if using non-uniform scaling
 - [ ] Shader Program Uniform cache: don't set uniform values if already set.
-- [ ] Shader Program Uniform: don't copy, use directly arrays.
+- [X] Shader Program Uniform: don't copy, use directly arrays.
 - [ ] Cull empty viewport/camera completely (no FrameBuffer binding)
 
 ### Ensure Zero allocation render loop
 - [ ] Intersection Visitors: add matrix stack support [#107](https://github.com/cedricpinson/osgjs/issues/107)
-- [ ] Double check any mem-leaks and use memory pools whenever possible
+- [X] Double check any mem-leaks and use memory pools whenever possible
 - [ ] Enhance getWorldMatrices to getWorldMatrix usage in Examples
