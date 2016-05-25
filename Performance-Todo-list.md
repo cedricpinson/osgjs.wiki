@@ -29,6 +29,6 @@
 - [ ] Cull empty viewport/camera completely (no FrameBuffer binding)
 
 ### Ensure Zero allocation render loop
-- [ ] Intersection Visitors: add matrix stack support [#107](https://github.com/cedricpinson/osgjs/issues/107)
+- [X] Intersection Visitors: add matrix stack support [#107](https://github.com/cedricpinson/osgjs/issues/107)
 - [X] Double check any mem-leaks and use memory pools whenever possible
 - [ ] Enhance getWorldMatrices to getWorldMatrix usage in Examples
