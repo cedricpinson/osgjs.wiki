@@ -9,6 +9,7 @@ more details https://github.com/cedricpinson/osgjs/wiki/Performance-Todo-list
 * Support for different formats( geoJson, kml, glTF3D, user-defined... ). The idea is to implement some kind of plugin system OSG-like
 * Support for different webGL versions ( as webGL2 is already here! )
 * Support for Multiple Render Targets ( webGL2 ) and/or WEBGL_draw_buffers ( webGL1)
+* Support for immutable texture per default (gl.texStorage2D) instead of gl.texImaage2D ( webGL2 ) as texture resize case is the least frequent
 * Implement OverlayNode
 
 ### Code refactors
