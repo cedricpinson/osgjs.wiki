@@ -62,8 +62,11 @@ This way allows to enclose the classes in groups.
  * /
 ```
 Define always method with the tag `@method`.
+
 Use always `@memberof` to enclose the method in the class it belongs. Be aware of the letter case.
+
 Use `@param` to document the function's parameters.
+
 Use `@return` to document the return value of a function.
 
 ### How to include examples
