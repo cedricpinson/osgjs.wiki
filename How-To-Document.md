@@ -21,7 +21,7 @@ This project is documented using [documentation.js](). It is a documentation gen
 ### IDE integration
 
 #### SublimeText
-If you're using the <u>SublimeText</u> editor you can install [PackageControl (https://packagecontrol.io/installation)
+If you're using the <u>SublimeText</u> editor you can install [PackageControl](https://packagecontrol.io/installation)
 and add the [DocBlockr](https://github.com/spadgos/sublime-jsdocs) plugin to write documentation comments easily.
 #### Emacs
 There exists also some integration for <u>Emacs</u>, for example https://github.com/mooz/js-doc 
