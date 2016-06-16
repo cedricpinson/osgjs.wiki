@@ -66,7 +66,7 @@ Use always `@memberof` to enclose the method in the class it belongs. Be aware o
 Use `@param` to document the function's parameters.
 Use `@return` to document the return value of a function.
 
-### How to include examples
+###How to include examples
  
  Use the tag `@example` to provide an example of how to use a documented item.
 
