@@ -18,8 +18,6 @@ This project is documented using [documentation.js](). It is a documentation gen
  ```
  grunt docs
  ```
- Also, you can generate only the documentation of each library executing **grunt docs-core**, **grunt docs-map** or **grunt docs-ui**.
-
 ### IDE integration
  
   #### SublimeText
