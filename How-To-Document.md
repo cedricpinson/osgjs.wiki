@@ -60,13 +60,13 @@ This way allows to enclose the classes in groups.
  * @param  {mask} here a fwe words about param
  * @return {value} here a few words about the return value
  * /
- * ```
+```
 Define always method with the tag `@method`.
 Use always `@memberof` to enclose the method in the class it belongs. Be aware of the letter case.
 Use `@param` to document the function's parameters.
 Use `@return` to document the return value of a function.
 
-###How to include examples
+### How to include examples
  
  Use the tag `@example` to provide an example of how to use a documented item.
 
@@ -78,6 +78,6 @@ Use `@return` to document the return value of a function.
  *    root.addChild( node );
  *    viewer.getManipulator().computeHomePosition();
  * } );
- */
+ * /
  ``` 
 
