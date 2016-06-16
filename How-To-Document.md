@@ -19,7 +19,8 @@ This project is documented using [documentation.js](). It is a documentation gen
  grunt docs
  ```
 ### IDE integration
- #### SublimeText
+
+#### SublimeText
 If you're using the <u>SublimeText</u> editor you can install [PackageControl (https://packagecontrol.io/installation)
 and add the [DocBlockr](https://github.com/spadgos/sublime-jsdocs) plugin to write documentation comments easily.
 #### Emacs
