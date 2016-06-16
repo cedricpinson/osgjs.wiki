@@ -1,4 +1,4 @@
-This section shows the guidelines to create the PointCloudViz Project Documentation. Descriptions
+This section shows the guidelines to create the osgjs API Documentation. Descriptions
 should be written in [Markdown](https://en.wikipedia.org/wiki/Markdown) format.
  
 This project is documented using [documentation.js](). It is a documentation generation system based in JSDoc syntax. For a complete description of the language visit [@use JSDoc](http://usejsdoc.org/).
