@@ -10,7 +10,7 @@ This project is documented using [documentation.js](). It is a documentation gen
  npm install -g documentation
  ```
   
- It's supposed that you previously did a $npm install in each library folder.  
+ It's supposed that you previously did a $npm install.  
 
 ### Generating the documentation
   
