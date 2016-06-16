@@ -71,12 +71,11 @@ Use `@return` to document the return value of a function.
  Use the tag `@example` to provide an example of how to use a documented item.
  
 ```
- /**
+/**
  * @example
  * //How to read a node and add it to the scene
  *  osgDB.readNodeURL( '../media/models/material-test/file.osgjs' ).then( function ( node ) {
  *    root.addChild( node );
  *    viewer.getManipulator().computeHomePosition();
  * } );
- * /
-```
+ */```
