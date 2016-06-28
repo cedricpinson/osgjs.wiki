@@ -57,7 +57,7 @@ This way allows to enclose the classes in groups.
  * Set the dimension mask.(we put here method description)
  * @method
  * @memberof osgUtil.PolytopeIntersector
- * @param  {mask} here a fwe words about param
+ * @param  {mask} here a few words about param
  * @return {value} here a few words about the return value
  * /
 ```
