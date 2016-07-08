@@ -32,13 +32,19 @@ Explain binaries, server, headers, etc. and link to convert models from OSG.
 
 Even though OSG.js is pretty similar to OSG, there are some differences you should know before you get crazy:
 ( TODO:explain).
-* Node is also a Group.
-* Matrix multiplication.
-* Shader construction
-* State managing ( ON | OFF stuff)
-* Text differences
+
+* Node is also a Group, so Group class does not exist.
+* Math classes are static classes ( i.e. to do a typicall Vector multiplication osg.Vec3.mult( vec1, vec2, result ) );
+* Matrix multiplication behaves different as in OSG, be careful about that.
+* There is no fixed pipeline in WebGL so osgjs implements a shader graph
+* Blocking code is implemented using promises, so it becomes asynchronous. 
+* Math precision is configurable( Float or Double )
+* State managing ON|OFF not always work as in OSG, as GL and webGL state stuff is managed differently. 
+* Text rendering is adapted to be like in OSG, but some aspects could differ.
 * PagedLOD and DatabasePager.
 * Reading files.
+* OSG.js is not complete, so you can miss some classes that you eventually would need to implement yourself. 
+
 
 ## Debugging OSG.js
 
