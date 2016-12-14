@@ -249,3 +249,20 @@ Poor:
     typeof x === 'undefined'
 
     x === void 0
+
+# GLSL CodeStyle
+
+Check code sample: 
+```cpp
+vec4 encodeRGBM(const in vec3 col, const in float range) {
+    if(range <= 0.0) {
+        return vec4(col, 1.0);
+    }
+    vec4 rgbm;
+    vec3 color = col / range;
+    rgbm.a = clamp( max( max( color.r, color.g ), max( color.b, 1e-6 ) ), 0.0, 1.0 );
+    rgbm.a = ceil( rgbm.a * 255.0 ) / 255.0;
+    rgbm.rgb = color / rgbm.a;
+    return rgbm;
+}
+```
