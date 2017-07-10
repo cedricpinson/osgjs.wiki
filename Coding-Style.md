@@ -46,25 +46,6 @@ poor:
 - Every case should have a break statement, except for the default case or when returning a value.
 - Assignment should not be used in a test.
 
-good:
-
-    switch ( value ) { 
-        case 1 : 
-            // ... 
-            break ;
-
-        case 2 : 
-
-            // ... 
-            break ;
-
-        default : 
-
-            // ... 
-            // no break keyword on the last case 
-
-    }
-
 ## Cycles
 
 ### for
