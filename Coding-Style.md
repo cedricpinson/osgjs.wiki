@@ -1,12 +1,6 @@
 # JavaScript CodeStyle
 
-Use tool like jshint and jsbeautify, the project comes with configuration, unittest will not pass if you dont respect coding style.
-
-## General Provisions
-
-- A new line should be  LF.
-- Indentation should be space.
-- No extra spaces at the end of lines (set up your text editor, so that it removes extra spaces when saving).
+Coding style is enforced with prettier-js so if you are not sure do a grunt prettier on your code and check the code with grunt check. unittest will not pass if you dont respect coding style.
 
 ## Naming
 
@@ -25,13 +19,7 @@ Private properties and methods of objects begin with an underscore _.
 ### Objects
 
 - Object should always be created by `{}` and not `new Object()`.
-- When creating an empty Object, use `{}` without spaces.
-- When creating an Object with keys, 
-   - There should be a single space after the opening bracket.
-   - There should be a single space before the closing bracket.
-   - Keys should be written without quotes. The exception is when it is necessary.
-   - The last value shouldn't be trailed with a comma.
-   - The comma shouldn't start a new line. It should always trail the previous value.
+- When creating an Object with keys, Keys should be written without quotes. The exception is when it is necessary.
 
 good:
 
@@ -45,146 +33,13 @@ good:
 
 poor:
 
-    var obj = {A:1,b:2,C:3};
-
-    var obj = {A:1, b:2, C:3};
-
-    var obj = {A : 1, b : 2, C : 3};
-
     var obj = { "A" : 1, "b" : 2, "C" : 3 };
-
-    var obj = { A : 1, b : 2, C : 3 };
-
-    var obj = { A :1, b :2, C :3 };
-
-    var obj = { A : 1 , b : 2 , C : 3 };
-
-    var obj = {
-        A : 1, 
-        b : 2, 
-        C : 3, 
-    };
-
-
-    var obj = {
-        A : 1 
-      , b : 2
-      , C : 3 
-    };
 
 ### Arrays
 
 - Arrays should always be created by `[]` and not `new Array()`.
-- When creating an empty Array, use `[]` without spaces.
-- When creating an Array with values, 
-   - There should be a single space after the opening bracket.
-   - There should be a single space before the closing bracket.
-   - The comma should have no space before and 1 space behind itself.
-   - The last value shouldn't be trailed with a comma.
-   - The comma shouldn't start a new line. It should always trail the previous value.
-
-good:
-
-    var arr = [ 1, 2, 3 ];
-
-    var arr = [
-        1, 
-        2, 
-        3 
-    ];
-
-poor:
-
-    var arr = [1,2,3];
-
-    var arr = [1, 2, 3];
-
-    var arr = [ 1 , 2 , 3 ];
-
-    var arr = [
-        1, 
-        2, 
-        3,
-    ];
-
-    var arr = [
-        1
-      , 2
-      , 3 
-    ];
-
-### Strings
-
-Strings are written using single quotes:
-
-good:
-
-    var  lyrics  =  'Never gonna Give you up, Never gonna Let you down' ;
-
-
-### Semicolon
-
-Semicolon are always placed.
-
-## Blocks
-
-- The opening brackets should be followed by 1 empty line.
-- The closing brackets should be behind 1 empty line.
-
-good:
-
-    if ( a === 0 ) {
-
-       // this is good
-       return true;
-
-    }
-
-poor:
-
-    if ( a === 0 ) {
-        // this is bad: missing empty line after '{' 
-        return true;
-
-    }
-
-    if ( a === 0 ) {
-
-        // this is bad: missing empty line before '}'
-        return true;
-    }
-
-    if ( a === 0 ){
-
-       // this is bad: no space before '{'
-       return true;
-
-    }
-
 
 ## Conditional instructions
-
-### if statement
-
-- The if statement should always contain a block unless there is a simple instructions.
-- If there is an else statement, it should be on the same line as the closing bracket of the block.
-- Assignment should not be used in a test.
-
-good:
-
-    if ( test ) { 
-
-        // ... 
-
-    } else { 
-
-        // ... 
-
-    }
-
-
-   if ( !test ) return 0;
-
 
 ### switch
 
@@ -194,9 +49,7 @@ good:
 good:
 
     switch ( value ) { 
-
         case 1 : 
-
             // ... 
             break ;
 
